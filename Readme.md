@@ -22,6 +22,10 @@
 
 ## 분수 탐험 교실 · 같은 질문에도 풀이 이력에 맞는 힌트
 
+![분수 탐험 교실의 분수 비교 질문과 안내 화면](https://raw.githubusercontent.com/kenitoa/school-project/a39264a9eaf5bd9b427e1b51da9031d81d9211d4/docs/screenshots/fraction-tutor.webp)
+
+*예제 학생으로 분수 비교 질문을 제출한 로컬 웹 앱 화면입니다.*
+
 초등 3~4학년 분수 학습용 멀티 에이전트 시제품입니다. “분모가 같은 분수는 어떻게 비교해?”라는 질문을 그대로 두고 걱정 표현이나 가상 학생의 최근 풀이 기록을 바꾸면, 설명과 힌트가 각각 어떤 근거로 결정되는지 비교할 수 있습니다.
 
 - **설명 근거와 학생 기록을 함께 확인.** 문서 워커는 분수 학습 자료에서 관련 내용을 찾고, MCP 시스템 워커는 로컬 SQLite에서 가상 학생의 최근 기록을 조회합니다.
@@ -33,6 +37,12 @@
 [실행과 단계별 시연](https://github.com/kenitoa/school-project/blob/final-project-my-own-multi-agent-project/README.md) · [에이전트 설계 문서](https://github.com/kenitoa/school-project/blob/final-project-my-own-multi-agent-project/DESIGN.md)
 
 ## 한신대학교 경기캠퍼스 3D 조감도 · 캠퍼스 전체에서 건물 내부까지
+
+![한신대학교 경기캠퍼스 전체 3D 조감도와 건물 탐색 패널](https://raw.githubusercontent.com/kenitoa/school-project/2165ba3fff106a69a840bcaf46d3bb1a85575078/evidence/screenshots/desktop-refinement-default.png)
+
+*실제 캠퍼스 조감도 화면. 건물과 외부 공간을 한 화면에서 탐색할 수 있습니다.*
+
+[건물 내부 상세 화면 보기](https://raw.githubusercontent.com/kenitoa/school-project/2165ba3fff106a69a840bcaf46d3bb1a85575078/evidence/screenshots/desktop-interior.png)
 
 Babylon.js 기반 캠퍼스 탐색 프로젝트입니다. 경기캠퍼스 전체를 위에서 살펴보고, 건물이나 시설을 검색해 해당 위치로 이동한 뒤 외관과 내부 상세를 볼 수 있습니다.
 
